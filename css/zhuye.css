@@ -1,0 +1,673 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 70px;
+    background-color: #ffffff;  /* 白色背景 */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);  /* 添加阴影 */
+}
+
+body {
+    padding-top: 70px;
+}
+
+.warp {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.warp ul {
+    list-style: none;
+    /* 去掉列表样式 */
+    margin: 0;
+    padding: 0;
+}
+
+.warp li {
+    display: flex;
+    /* 弹性布局 */
+    align-items: center;
+    /* 垂直居中 */
+    height: 70px;
+    float: left;
+    /* 左浮动 */
+}
+
+.lab-name {
+    padding-left: 10px;
+    font-size: 23px;
+    color: #01436B;  /* 深蓝色文字 */
+}
+
+.lab-name .lab-logo {
+    height: 35px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 8px;
+    border-radius: 0;
+    border-right: none;
+    padding-right: 0;
+}
+
+.warp li img {
+    max-width: 100%;
+    max-height: 100%;
+
+    /* 保持图片比例 */
+    border-right: 2px solid rgba(140, 140, 140, 0.35);
+    /* 添加右边框 */
+    padding-right: 10px;
+    /* 添加右边距 */
+    padding-left: 0;
+}
+
+.nav-right {
+    float: right;
+    
+}
+
+.nav-right a {
+    font-size: 16px;
+    color: #333333;  /* 深灰色文字 */
+    margin: 0 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-right li:hover {
+    background-color: #f5f5f5;  /* 悬浮时浅灰背景 */
+}
+
+.nav-right li:hover a {
+    color: #01436B;  /* 悬浮时深蓝色 */
+}
+
+.banner {
+    width: 100%;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 72px 20px 68px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #eaf4ff 0%, #dbeeff 100%);
+    position: relative;
+}
+
+.banner p {
+    position: static;
+    margin: 0;
+    line-height: 1.4;
+    color: #01436B;
+    text-align: center;
+    text-shadow: none;
+    max-width: 1000px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: bannerFadeUp 1.2s ease-out forwards;
+}
+
+.banner .banner-title {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    animation-delay: 0.1s;
+}
+
+.banner .banner-subtitle {
+    font-size: 24px;
+    font-weight: 500;
+    opacity: 0.95;
+    letter-spacing: 0.04em;
+}
+
+.banner .banner-description {
+    font-size: 18px;
+    font-weight: 400;
+    color: #36698d;
+    max-width: 980px;
+    animation-delay: 1.2s;
+}
+
+@keyframes bannerFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.intro {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.feature-section {
+    padding: 70px 0 40px;
+    background: #fff;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px 22px;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #fbfdff 0%, #f4f9fd 100%);
+    box-shadow: 0 10px 26px rgba(1, 67, 107, 0.08);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(1, 67, 107, 0.12);
+}
+
+.feature-icon {
+    flex: 0 0 68px;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: #eef4fb;
+    overflow: hidden;
+    border: 1px solid rgba(1, 67, 107, 0.08);
+}
+
+.feature-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.feature-copy {
+    min-width: 0;
+}
+
+.feature-copy h2 {
+    font-size: 25px;
+    line-height: 1.2;
+    color: #01436B;
+    margin: 0 0 10px;
+}
+
+.feature-copy p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.72;
+    color: #4a5563;
+}
+
+.intro h1 {
+    font-size: 32px;
+    color: #01436B;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.intro h1 .iconfont {
+    font-size: 36px;
+    color: #01436B;
+}
+
+.intro>.warp {
+    border-bottom: 2px solid rgba(140, 140, 140, 0.35);
+
+}
+
+.intro>.warp>h1>span {
+    font-size: 28px;
+}
+
+.intro-warp {
+    width: 1200px;
+    margin: 0 auto;
+    margin-top: 10px;
+    background: #fff;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.intro-layout {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.intro-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.intro-copy p {
+    text-indent: 2em;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #555;
+    margin-left: 20px;
+}
+
+.slider-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.intro-banner {
+    width: 743px;
+    height: 447px;
+    background-image: url("../images/tacilesensor.jpg");
+    /* 修改路径，使用 ../ 回到上一级目录 */
+    background-size: cover;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.intro-banner p {
+    font-size: 20px;
+    color: #01436B;
+    padding-top: 470px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.slider {
+    width: 100%;
+    max-width: 560px;
+    height: 380px;
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    max-width: 92%;
+    max-height: 74%;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.slide p {
+    font-size: 18px;
+    color: #01436B;
+    text-align: center;
+    margin: 0;
+    padding: 0 12px;
+}
+
+.slider-nav button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(1, 67, 107, 0.6);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.slider-nav button:hover {
+    background: rgba(1, 67, 107, 0.9);
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(1, 67, 107, 0.3);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: #01436B;
+}
+
+.copyright {
+    background: #002248;
+    padding: 30px 0;
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+}
+
+.footer-bottom p:first-child {
+    font-weight: 500;
+    color: #fff;
+}
+
+.latest-container {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.latest-container .warp {
+margin-top: -30px;
+}
+
+.latest-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.latest-single {
+    display: flex;
+    justify-content: center;
+}
+
+.latest-section {
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 0;
+    padding: 0 0 20px 0;
+    box-shadow: none;
+}
+
+.latest-section h2 {
+    font-size: 24px;
+    color: #01436B;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.latest-section h2 .iconfont {
+    font-size: 24px;
+}
+
+.latest-list {
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 0 0;
+}
+
+.latest-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.latest-item:hover {
+    background: #f5f5f5;
+    transform: translateX(5px);
+}
+
+.latest-item .date,
+.latest-item .journal {
+    min-width: 100px;
+    font-size: 14px;
+    color: #666;
+}
+
+.latest-item .title {
+   
+    flex: 1;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.latest-item .title:hover {
+    color: #01436B;
+}
+
+.view-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 50px;
+    margin-right: -50px;
+    color: #01436B;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s;
+    float: right;
+}
+
+.view-more:hover {
+    background: rgba(1, 67, 107, 0.1);
+    transform: translateX(5px);
+}
+
+.view-more .iconfont {
+    font-size: 12px;
+}
+
+/* 移动端适配 */
+@media screen and (max-width: 768px) {
+    .warp {
+        padding: 0 15px;
+    }
+
+    /* 导航栏适配 */
+    .header {
+        height: auto;
+    }
+
+    .header .warp {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .nav-right {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .nav-right li {
+        margin: 5px;
+    }
+
+    .nav-right a {
+        font-size: 14px;
+        margin: 0 10px;
+    }
+
+    /* banner适配 */
+    .banner {
+        min-height: 420px;
+        padding: 0;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .banner p {
+        font-size: 20px;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* 实验室简介适配 */
+    .intro-warp {
+        padding: 20px;
+    }
+
+    .feature-section {
+        padding: 50px 0 20px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 22px;
+    }
+
+    .feature-copy h2 {
+        font-size: 22px;
+    }
+
+    .intro-warp p {
+        font-size: 14px;
+    }
+
+    /* 轮播图适配 */
+    .slider {
+        height: auto;
+    }
+
+    .slide img {
+        height: auto;
+        max-height: 300px;
+    }
+
+    .slide p {
+        font-size: 16px;
+    }
+
+    .slider-nav button {
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+
+    /* 最新动态适配 */
+    .latest-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .latest-section {
+        padding: 15px;
+    }
+
+    .latest-item {
+        padding: 10px;
+    }
+
+    /* 页脚适配 */
+    .footer-bottom {
+        padding: 15px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
+/* 科研项目 */
+.project-container {
+    background: #f8fbff;
+}
+
+.project-section {
+    background: #f8fbff;
+    position: relative;
+    padding-bottom: 50px !important;
+    max-width: 1100px;
+}
+
+.project-content {
+    display: flex;
+    gap: 60px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.project-img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    flex-shrink: 0;
+    margin-left: -10px;
+}
+
+.project-text {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #555;
+    margin: 0;
+    text-indent: 2em;
+    flex: 1;
+}
+
+.project-more {
+    position: absolute;
+    right: 0;
+    bottom: 20px;
+}
